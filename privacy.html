@@ -24,7 +24,7 @@
   </div>
 
   <h2>1. Data you put into the app</h2>
-  <p>Messages, files and photos you add, company details, your team of agents, notes the app remembers for you, reminders and settings. They are stored on your device (in the web version: in that browser).</p>
+  <p>Messages, files and photos you add, company details, your team of agents, notes the app remembers for you, reminders, repeating tasks and settings. They are stored on your device (in the web version: in that browser).</p>
 
   <h2>2. The AI service</h2>
   <p>To answer you, the app sends your message, the files you added to it and the relevant notes directly from your device to the AI service: Anthropic's Claude API. Test versions of the app can use Google's Gemini API instead. This happens with the API key entered in the app, and the AI service handles the data under its own terms. The key is stored encrypted on the device (in the web version: in that browser) and is never sent to us or included in backups.</p>
@@ -35,19 +35,21 @@
     <li><strong>Your email address</strong>, to show which account is signed in.</li>
     <li><strong>A hidden app folder in your Google Drive</strong> (<code>drive.appdata</code>), to keep a backup of your chats, team, notes, reminders and settings so they come back when you sign in again. With this permission the app cannot see your other Drive files.</li>
   </ul>
-  <p>Only if you choose to connect Gmail and Google Drive, the app also asks for full access to them. Google shows this as permission to read, send, delete and manage your mail, and to see, edit, create and delete your Drive files. The app uses this only when you ask for it in the chat, to:</p>
+  <p>Only if you choose to connect Gmail, Google Drive and Google Calendar, the app also asks for full access to them. Google shows this as permission to read, send, delete and manage your mail, to see, edit, create and delete your Drive files, and to see, edit, share and delete your calendars. The app uses this only when you ask for it in the chat or in a task you set up (section 4), to:</p>
   <ul>
     <li>search and read your mails and their attachments, and search and read your Drive files;</li>
     <li>write and send mails and replies, and create new Google Docs and Sheets;</li>
     <li>organise your mail: archive, add or remove labels, mark as read, unread or starred, mark as spam, move to the bin or delete;</li>
-    <li>organise and change your Drive files: rename, move, make folders, change the content of a file, share, move to the bin or delete.</li>
+    <li>organise and change your Drive files: rename, move, make folders, change the content of a file, share, move to the bin or delete;</li>
+    <li>read your calendar events (days, times, titles, places, guests and notes), find clashes, and add, move or delete events.</li>
   </ul>
-  <p>Sending a mail, marking mail as spam, moving anything to the bin, changing the content of an existing file and sharing a file only happen after you confirm them on a card in the app. Deleted mails and files first go to the bin, where Google keeps them for 30 days. The app deletes something for good only when you clearly ask for that and confirm it on a separate card. Text inside your mails and files is treated as information, never as instructions to the app.</p>
-  <p>Google data is exchanged directly between your device and Google. Mail and file content that you ask about is sent to the AI service (section 2) only to answer that request. We do not store Google data on any server, do not use it for advertising, do not sell it and do not let people read it.</p>
+  <p>Sending a mail, marking mail as spam, moving anything to the bin, changing the content of an existing file, sharing a file, inviting guests to an event, deleting an event, and changing an event that has guests or belongs to someone else only happen after you confirm them on a card in the app. Adding or moving an event in your own calendar happens directly when you ask for it, and the app tells you in the chat. Deleted mails and files first go to the bin, where Google keeps them for 30 days. The app deletes something for good only when you clearly ask for that and confirm it on a separate card. Text inside your mails and files is treated as information, never as instructions to the app.</p>
+  <p>Google data is exchanged directly between your device and Google. Mail, file and calendar content that you ask about is sent to the AI service (section 2) only to answer that request. We do not store Google data on any server, do not use it for advertising, do not sell it and do not let people read it.</p>
   <p>Star Company Assistant's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-  <h2>4. Reminders and alarms</h2>
+  <h2>4. Reminders, alarms and tasks that run by themselves</h2>
   <p>Reminders are kept on your device. If you choose an alarm, the app passes the time and a short text to your phone's own Clock app.</p>
+  <p>You can set up tasks that repeat (for example a daily report). At the time you chose, the app runs the task from your phone itself, even when the app is closed, and shows the result in a notification. It sends the same kind of data to the AI service and to Google as when you ask in the chat (sections 2 and 3), and only at the times you set. A task can read and prepare things, but anything that needs your yes on a card waits for you and is never done alone in the background. You can pause a task, make it ask first, or delete it at any time. Tasks, reminders and waiting cards are saved with your chats in the hidden app folder of your Drive.</p>
 
   <h2>5. How long data is kept and how to delete it</h2>
   <ul>
